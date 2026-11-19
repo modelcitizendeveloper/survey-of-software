@@ -1130,6 +1130,37 @@ sections:
         subtitle: Chromaprint / AcoustID, dejavu, musicbrainzngs, mutagen, beets
       - code: "1.278-1.279"
         future: true
+  - range: "1.280-289"
+    title: Interactive Scenes, Games & Virtual Spaces
+    entries:
+      - code: "1.280"
+        title: 2D Game Frameworks
+        subtitle: Phaser, PixiJS, Kaplay, LOVE, Pygame, Godot 2D
+      - code: "1.281"
+        title: Point-and-Click Adventure & Interactive Fiction Engines
+        subtitle: Twine, Ink, Ren'Py, Adventure Game Studio, Godot adventure kits
+      - code: "1.282"
+        title: Tile Maps, Level Editors & Hidden Areas
+        subtitle: Tiled, LDtk, fog-of-war and field-of-view libraries
+      - code: "1.283"
+        title: 3D Engines for the Browser
+        subtitle: three.js, Babylon.js, PlayCanvas, A-Frame
+      - code: "1.284"
+        title: General Game Engines
+        subtitle: Godot, Unity, Unreal, Bevy, Defold
+      - code: "1.285"
+        title: 360 Panorama & Virtual Tour Viewers
+        subtitle: Pannellum, Marzipano, Photo Sphere Viewer
+      - code: "1.286"
+        title: Multiplayer Rooms & Game State Sync
+        subtitle: Colyseus, Nakama, boardgame.io, PartyKit
+      - code: "1.287"
+        future: true
+      - code: "1.288"
+        title: CAD Kernels & Parametric Modeling
+        subtitle: Open CASCADE, CadQuery, build123d, OpenSCAD, JSCAD
+      - code: "1.289"
+        future: true
   - range: "1.300-309"
     title: Civic & Government Data
     entries:
