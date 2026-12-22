@@ -51,7 +51,7 @@ description: "Software library research across sorting, search, NLP, ML, fronten
 - ✅ [**1.006** Graph Search](/survey/1-006) - A*, Dijkstra, BFS/DFS implementations
 - ✅ [**1.007** Pattern Matching Algorithms](/survey/1-007) - KMP, Boyer-Moore, Aho-Corasick, Rabin-Karp
 - ✅ [**1.008** Time Series Search - DTW, shapelet discovery](/survey/1-008)
-- ✅ [**1.009** Similarity Search](/survey/1-009) - LSH, MinHash, SimHash
+- ✅ [**1.009** Similarity Search](/survey/1-009) - FAISS, Annoy, ScaNN, datasketch
 
 ---
 
